@@ -7,7 +7,7 @@ require (
 	github.com/gonvenience/term v1.0.5
 	github.com/lucasb-eyer/go-colorful v1.5.0
 	github.com/onsi/ginkgo/v2 v2.40.3
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/gomega v1.47.5
 	github.com/pkg/errors v0.9.1
 	go.yaml.in/yaml/v2 v2.4.5
 	go.yaml.in/yaml/v3 v3.0.6
